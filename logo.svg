@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#da3732"/>
+      <stop offset="1" stop-color="#b72e28"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 36px 'Segoe UI', sans-serif; fill: url(#g); }
+      .sub { font: 600 14px 'Segoe UI', sans-serif; fill: #374151; }
+      .mark { fill: url(#g); }
+    </style>
+  </defs>
+  <!-- Decorative faucet-like mark -->
+  <g transform="translate(18,12)">
+    <path class="mark" d="M40 8c-6 0-11 5-11 11v6h-4a4 4 0 0 0-4 4v18a4 4 0 0 0 4 4h40a4 4 0 0 0 4-4V39h-8v6H44v-6h-8v-6c0-4.9 4-9 9-9h4v-6c0-9-7-16-16-16z" opacity="0.95"/>
+    <circle cx="66" cy="20" r="6" fill="#d4af37" />
+  </g>
+  <text x="120" y="50" class="title">VISION</text>
+  <text x="120" y="78" class="sub">Sanitary Fittings — Premium | Reliable | Durable</text>
+</svg>
